@@ -1,0 +1,91 @@
+{
+  "version": 3,
+  "projects": [
+    {
+      "id": "lbb",
+      "art": "gold",
+      "title": "LBB PLUS",
+      "category": "mobile",
+      "english": "A mobile banking app for Lao Bullion Bank.",
+      "lao": "ແອັບທະນາຄານມືຖືສຳລັບທະນາຄານຄຳແຫ່ງ ສປປ ລາວ."
+    },
+    {
+      "id": "plus",
+      "art": "pos",
+      "title": "Plus Card POS",
+      "category": "pos",
+      "english": "A point-of-sale system for Plus Card.",
+      "lao": "ລະບົບຂາຍໜ້າຮ້ານສຳລັບ Plus Card."
+    },
+    {
+      "id": "jmart",
+      "art": "mart",
+      "title": "Jmart Admin",
+      "category": "web",
+      "english": "An administration app that brings the Jmart web interface into a mobile WebView.",
+      "lao": "ແອັບສຳລັບຜູ້ດູແລ Jmart ທີ່ສະແດງໜ້າເວັບຜ່ານ WebView ໃນມືຖື."
+    },
+    {
+      "id": "gubi",
+      "art": "blog",
+      "title": "Gubi Blog",
+      "category": "web",
+      "english": "A blog application using WebView to display Gubi articles on mobile.",
+      "lao": "ແອັບບລັອກທີ່ໃຊ້ WebView ເພື່ອສະແດງບົດຄວາມ Gubi ໃນມືຖື."
+    },
+    {
+      "id": "qri",
+      "art": "qri",
+      "title": "QRI POS",
+      "category": "pos",
+      "english": "A point-of-sale application for QRI.",
+      "lao": "ແອັບຂາຍໜ້າຮ້ານສຳລັບ QRI."
+    }
+  ],
+  "packages": [
+    {
+      "id": "task",
+      "title": "Quick fix",
+      "local": "ແກ້ໄຂສະເພາະຈຸດ",
+      "english": "One bug or a small UI change in your existing app. Includes testing and a code handoff.",
+      "lao": "ແກ້ບັນຫາໜຶ່ງຈຸດ ຫຼື ປັບໜ້າຈໍແອັບເດີມ ພ້ອມທົດສອບ ແລະ ສົ່ງມອບໂຄດ.",
+      "price": 500000,
+      "unit": "task"
+    },
+    {
+      "id": "project",
+      "title": "Project build",
+      "local": "ພັດທະນາເປັນໂຄງການ",
+      "english": "A Flutter app or website with an agreed feature list, API integration and release support.",
+      "lao": "ສ້າງແອັບ Flutter ຫຼື ເວັບໄຊຕາມຂອບເຂດທີ່ຕົກລົງ ພ້ອມເຊື່ອມຕໍ່ API ແລະ ຊ່ວຍເປີດໃຊ້ງານ.",
+      "price": 10000000,
+      "unit": "project"
+    },
+    {
+      "id": "month",
+      "title": "Monthly support",
+      "local": "ດູແລລາຍເດືອນ",
+      "english": "Reserve developer time each month for new features, maintenance and app updates alongside your team.",
+      "lao": "ຈອງເວລາລາຍເດືອນເພື່ອເພີ່ມຟັງຊັນ ບຳລຸງຮັກສາ ແລະ ອັບເດດແອັບຮ່ວມກັບທີມຂອງທ່ານ.",
+      "price": 5000000,
+      "unit": "month"
+    }
+  ],
+  "profile": {
+    "first": "Singthou",
+    "last": "Saydala",
+    "skills": "Flutter, Cubit, Firebase, GraphQL, FastAPI, Android, iOS",
+    "email": "sorngsaydala@gmail.com",
+    "whatsapp": "+8562095523554",
+    "github": "",
+    "linkedin": "",
+    "facebook": "",
+    "website": "",
+    "status": "Available for freelance",
+    "statusLo": "ພ້ອມຮັບວຽກຟຣີແລນ",
+    "intro": "Mobile developer based in Vientiane, Laos. I build Flutter apps and web tools for businesses.",
+    "introLo": "ຂ້ອຍເປັນນັກພັດທະນາແອັບມືຖືຢູ່ວຽງຈັນ ຮັບສ້າງແອັບ Flutter ແລະ ລະບົບເວັບສຳລັບທຸລະກິດ.",
+    "about": "I’ve helped build mobile banking and point-of-sale apps. I earned my higher diploma in IT from Lao-Top College in 2024.",
+    "aboutLo": "ຂ້ອຍເຄີຍຮ່ວມພັດທະນາແອັບທະນາຄານ ແລະ ລະບົບຂາຍໜ້າຮ້ານ. ຂ້ອຍຈົບຊັ້ນສູງສາຂາໄອທີຈາກວິທະຍາໄລ Lao-Top ໃນປີ 2024."
+  }
+}
